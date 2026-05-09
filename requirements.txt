@@ -1,0 +1,49 @@
+# Core LLM
+ollama==0.3.3
+langchain==0.3.25
+langchain-community==0.3.24
+langchain-ollama==0.3.3
+langgraph==0.2.73
+
+# Data Processing
+pandas==2.2.3
+openpyxl==3.1.5
+numpy==2.2.5
+duckdb==1.2.2
+scipy==1.15.3
+
+# Indian Financial Data
+mftool==2.6
+yfinance==0.2.61
+requests==2.32.3
+beautifulsoup4==4.13.4
+fredapi==0.5.2
+
+# CAS PDF Parsing
+casparser[fast]==0.18.0
+
+# General PDF Parsing
+docling==2.31.0
+
+# OCR for Screenshots
+paddleocr==2.9.1
+
+# Vector Store + Embeddings
+lancedb==0.20.0
+sentence-transformers==3.4.1
+torch==2.6.0
+
+# Sandboxed Code Execution
+RestrictedPython==7.4
+
+# Web Search
+duckduckgo-search==8.0.1
+
+# UI
+streamlit==1.45.1
+plotly==6.1.1
+
+# Utilities
+python-dotenv==1.1.0
+pydantic==2.11.4
+pyarrow==20.0.0
