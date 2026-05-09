@@ -1,9 +1,10 @@
-# Core LLM
-ollama==0.3.3
-langchain==0.3.25
-langchain-community==0.3.24
-langchain-ollama==0.3.3
-langgraph==0.2.73
+# Core LLM — let pip resolve compatible versions within these ranges
+ollama>=0.5.0
+langchain>=1.0.0
+langchain-community>=0.3.0
+langchain-ollama>=1.0.0
+langchain-core>=0.3.0
+langgraph>=1.0.0
 
 # Data Processing
 pandas==2.2.3
@@ -20,16 +21,16 @@ beautifulsoup4==4.13.4
 fredapi==0.5.2
 
 # CAS PDF Parsing
-casparser[fast]==0.18.0
+casparser[fast]==0.8.1
 
 # General PDF Parsing
-docling==2.31.0
+docling==2.93.0
 
 # OCR for Screenshots
-paddleocr==2.9.1
+paddleocr==2.10.0
 
 # Vector Store + Embeddings
-lancedb==0.20.0
+lancedb==0.30.2
 sentence-transformers==3.4.1
 torch==2.6.0
 
