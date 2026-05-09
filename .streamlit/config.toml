@@ -1,0 +1,10 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = false
+port = 8501
+
+[logger]
+# Suppress torch.classes watcher noise
+level = "error"

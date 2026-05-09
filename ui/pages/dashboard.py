@@ -25,7 +25,7 @@ def render() -> None:
 
     if mf_holdings.empty and manual_assets.empty:
         st.warning("No portfolio data found. Please upload your portfolio file first.")
-        st.page_link("ui/pages/upload.py", label="Upload Portfolio →")
+        st.markdown("👈 Use the **Upload Portfolio** option in the sidebar to get started.")
         return
 
     # ── Top Metrics ───────────────────────────────────────────────────────────
